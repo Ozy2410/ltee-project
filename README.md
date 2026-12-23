@@ -1,5 +1,7 @@
 # LTEE variant calling
 
+https://handle.test.datacite.org/10.5072/zenodo.669356
+
 Variant calling on three *E. coli* clones from population Ara-3 of Richard
 Lenski's Long-Term Evolution Experiment (LTEE), frozen at 5,000, 15,000 and
 50,000 generations. Question: how many mutations accumulated, and is the
@@ -9,7 +11,7 @@ Built as the example project of the Reproducible and Open Science lessons.
 The analysis steps follow the Data Carpentry lesson *Wrangling
 Genomics* (CC BY 4.0).
 
-Author: Ada Lovelace (ORCID [0000-0002-1825-0097](https://orcid.org/0000-0002-1825-0097))
+Author: Ahmad Fauzi Ramadhan (ORCID [0009-0008-8440-5377](https://orcid.org/0009-0008-8440-5377))
 
 ## Publication
 
