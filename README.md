@@ -25,7 +25,7 @@ connection. Linux or macOS (on Windows use WSL2: `bwa`, `samtools` and
 `bcftools` have no Windows builds). No other installation is needed.
 
 ```bash
-git clone https://github.com/ada-lovelace/ltee-project.git
+git clone https://github.com/Ozy2410/ltee-project.git
 cd ltee-project
 pixi run reproduce
 ```
