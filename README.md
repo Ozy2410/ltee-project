@@ -1,5 +1,7 @@
 # LTEE variant calling
 
+https://handle.test.datacite.org/10.5072/zenodo.669356
+
 Variant calling on three *E. coli* clones from population Ara-3 of Richard
 Lenski's Long-Term Evolution Experiment (LTEE), frozen at 5,000, 15,000 and
 50,000 generations. Question: how many mutations accumulated, and is the
@@ -23,7 +25,7 @@ connection. Linux or macOS (on Windows use WSL2: `bwa`, `samtools` and
 `bcftools` have no Windows builds). No other installation is needed.
 
 ```bash
-git clone https://github.com/ada-lovelace/ltee-project.git
+git clone https://github.com/Ozy2410/ltee-project.git
 cd ltee-project
 pixi run reproduce
 ```
